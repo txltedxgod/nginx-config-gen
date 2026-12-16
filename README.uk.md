@@ -2,13 +2,23 @@
 
 [English](README.md) · [Українська](README.uk.md)
 
-Declarative Nginx and Caddy reverse proxy configuration generator from YAML specs in Python
+CLI-генератор на Click і Jinja2 (`nginx-gen`), який створює конфігурації Nginx `server {}` та Caddyfile із валідованих через Pydantic v2 YAML-специфікацій.
+
+---
 
 ## Швидкий старт
 
 ```bash
 pip install -r requirements.txt
-pytest
+pip install -e .
+nginx-gen generate -f example.spec.yaml -o app.conf
+```
+
+## Тестування та лінтинг
+
+```bash
+ruff check .
+pytest -v tests/
 ```
 
 ## Ліцензія
