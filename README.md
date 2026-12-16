@@ -1,5 +1,7 @@
 # nginx-config-gen
 
+[English](README.md) · [Українська](README.uk.md)
+
 > Declarative **Nginx** & **Caddy** reverse proxy configuration generator from clean YAML definitions in **Python**.
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python)](https://python.org)
